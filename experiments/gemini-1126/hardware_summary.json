@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "peak_sampled_hbm_mib_per_card": [
+      11704,
+      11704,
+      11704,
+      11704
+    ],
+    "worker_cpu_cores_median": 0.38843815738366083,
+    "rank_local_page_fraction_median": 0.11763901121588945
+  },
+  "gloo": {
+    "peak_sampled_hbm_mib_per_card": [
+      11705,
+      11704,
+      11706,
+      11704
+    ],
+    "worker_cpu_cores_median": 2.1575914619610206,
+    "rank_local_page_fraction_median": 0.7275483124510678
+  },
+  "profile": {
+    "peak_sampled_hbm_mib_per_card": [
+      11705,
+      11706,
+      11706,
+      11704
+    ],
+    "worker_cpu_cores_median": 2.5025549698882252,
+    "rank_local_page_fraction_median": 0.823954710583827
+  }
+}
