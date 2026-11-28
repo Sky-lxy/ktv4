@@ -1,5 +1,7 @@
 # KTV4 · DeepSeek V4 Flash W8A8
 
+**当前推荐版本和完整构建入口**：[R12_BASE · 四卡 TP4](releases/r12-tp4)。
+
 节点二的 TP4 服务源码与 2026-11-26 单请求 decode 实验。
 
 | 目录 | 内容 |
