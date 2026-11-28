@@ -1,0 +1,23 @@
+{
+  "variant": "fixedAD_cross_uds_one_direct_hbm_packed_sum32_super",
+  "OMP_NUM_THREADS": 44,
+  "R10_LAYERS": 3,
+  "R10_POLICY": "membind",
+  "R6_GE_CONFIG": "static",
+  "KTV4_M_BUCKET": 0,
+  "HCCL_DETERMINISTIC": true,
+  "devices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "checkpoint_revision": "a037dcf99003c6a46cb12b30d83ffb5519e5fa3f",
+  "OMP_WAIT_POLICY": "PASSIVE",
+  "GOMP_SPINCOUNT": "INFINITE",
+  "features": [
+    "fastargs",
+    "pinned"
+  ],
+  "parent": "R10_FIXED"
+}
